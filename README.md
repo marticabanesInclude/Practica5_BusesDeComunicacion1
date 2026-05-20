@@ -139,7 +139,7 @@ ESP32 GPIO9  → SCL OLED + SCL sensor AHT
 
 Foto del muntatge:
 
-![Foto connexió física Exercici 2](Imatges_P5/imatge_muntatge.png)
+![Foto connexió física Exercici 2](Imatges_P5/imatge_muntatge.jpeg)
 
 ---
 
@@ -149,11 +149,7 @@ En aquest exercici, la principal sortida del sistema és la pantalla OLED, on es
 
 El funcionament s’ha comprovat amb un vídeo on es veu com varia la temperatura quan s’apropa aigua freda al sensor. Això demostra que el valor mostrat prové del sensor extern.
 
-[Vídeo canvi de temperatura Exercici 2](Exercici_2/video_temperatura_ex2.mp4)
-
-Si el vídeo és massa gran per pujar-lo a GitHub, es pot consultar aquí:
-
-[Vídeo Exercici 2 - Google Drive](https://drive.google.com/file/d/1Q63emTMnyLHMLvJ97j8Xt6L6PR3vZGKO/view?t=1.414)
+[Vídeo Exercici 2 canvi de temperatura - Google Drive](https://drive.google.com/file/d/1Q63emTMnyLHMLvJ97j8Xt6L6PR3vZGKO/view?t=1.414)
 
 ---
 
