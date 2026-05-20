@@ -1,4 +1,4 @@
-# PRÀCTICA 5: Bus I2C - part 1 (no pujar nota)
+# PRÀCTICA 5: Bus I2C 
 
 **Alumne:** Martí Cabanes
 
